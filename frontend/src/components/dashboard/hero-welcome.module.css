@@ -1,0 +1,31 @@
+.hero {
+  padding: 32px 0 12px;
+}
+
+.greeting {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.userName {
+  font-family: var(--pp-font-display), ui-sans-serif, system-ui, sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--pp-text);
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: var(--pp-text-muted);
+  max-width: 50ch;
+}
+
+@media (max-width: 560px) {
+  .userName {
+    font-size: 28px;
+  }
+}
